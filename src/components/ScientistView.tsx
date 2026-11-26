@@ -105,7 +105,7 @@ const research: ResearchOutput[] = [
     authors: "Hossein Motlagh, N., Varol, A., Zaidan, M. A., Fung, P. L., Varjonen, S., Nurmi, P., & Tarkoma, S.",
     journal: "IEEE Internet of Things Journal",
     year: "2026",
-    thumbnail: "https://ieeexplore.ieee.org/mediastore/IEEE/content/media/6488907/11806077/11717495/hosse1-3738935-large.gif",
+    thumbnail: "https://ieeexplore.ieee.org/mediastore/IEEE/content/media/6488907/11806077/11717495/hosse1-3738935-small.gif",
     link: "http://doi.org/10.1109/JIOT.2026.3738935",
     summary: "In this work, we investigate whether environmental sensing can provide a privacy-preserving alternative for monitoring visitor flows in commercial spaces using 14 multivariable sensors deployed at Tripla shopping mall in Helsinki."
   },
