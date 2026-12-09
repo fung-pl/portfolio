@@ -344,6 +344,14 @@ export default function ArtistView() {
                 >
                   <Download size={14} /> VIEW CV
                 </a>
+                <a 
+                  href="/pictureportfolio-fung.pdf" 
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-2 text-xs font-mono font-bold text-white bg-rose-500 hover:bg-rose-600 transition-all px-6 py-3 rounded-full shadow-lg shadow-rose-500/20"
+                >
+                  <Download size={14} /> VIEW PORTFOLIO
+                </a>
                 <a href="mailto:drfungpaklun@gmail.com" className="flex items-center gap-2 text-xs font-mono font-bold text-white bg-rose-500 hover:bg-rose-600 transition-all px-6 py-3 rounded-full shadow-lg shadow-rose-500/20">
                   <Mail size={14} /> SEND EMAIL
                 </a>
